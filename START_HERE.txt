@@ -1,0 +1,21 @@
+HERITAGEQUEST 1.2 — SOURCE / WINDOWS BUILD PACKAGE
+Suailim Islam Sakif | 23101501 | CSE489 | Serial 41
+
+1. Extract this ZIP completely.
+2. On your Windows PC with Android Studio installed, double-click BUILD_AND_INSTALL.bat.
+   Internet and SDK/JDK are required; review any SDK license prompts.
+3. If the script succeeds, the APK is in build/delivery/HeritageQuest-debug.apk.
+   With one authorized emulator/device connected, it attempts installation and launch.
+
+No APK is included in this ZIP: Android SDK and Gradle were unavailable in the
+creation environment and network download attempts failed. This is an updated
+source candidate, not a verified installable app. The Windows script is untested.
+75 standalone Kotlin checks passed and all 10 Kotlin/Kotlin DSL files parsed.
+Actual device, cloud, security emulator, maps coverage and image tests are pending.
+
+No credentials are required for device-only demo accounts. First local account
+is a demo admin; subsequent accounts are ordinary members. Use a disposable
+password. Real Firebase and embedded Google Street View require your own project
+configuration. External Maps can be opened without a key (internet required).
+See README.md and Doc/Verification.md for details. Do not claim all features
+work until they have passed the device acceptance checklist.

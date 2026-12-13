@@ -1,0 +1,23 @@
+PASS ./checks/LocalAccountsTest.kt (0 syntax errors)
+PASS ./checks/MilestoneLogicTest.kt (0 syntax errors)
+PASS ./settings.gradle.kts (0 syntax errors)
+PASS ./build.gradle.kts (0 syntax errors)
+PASS ./app/build.gradle.kts (0 syntax errors)
+PASS ./app/src/test/java/com/example/heritagequest/FullLogicTest.kt (0 syntax errors)
+PASS ./app/src/main/java/com/example/heritagequest/MainActivity.kt (0 syntax errors)
+PASS ./app/src/main/java/com/example/heritagequest/StreetViewActivity.kt (0 syntax errors)
+PASS ./app/src/main/java/com/example/heritagequest/MilestoneLogic.kt (0 syntax errors)
+PASS ./app/src/main/java/com/example/heritagequest/LocalAccounts.kt (0 syntax errors)
+PASS JSON backend/package.json
+PASS JSON backend/firebase.json
+PASS XML app/src/main/AndroidManifest.xml
+PASS JSON app/src/main/assets/catalog.json
+PASS XML app/src/main/res/drawable/ic_heritage.xml
+PASS XML app/src/main/res/layout/activity_main.xml
+PASS XML app/src/main/res/values/styles.xml
+PASS JavaScript syntax app/src/main/assets/tour/hotspots.js
+PASS JavaScript syntax app/src/main/assets/tour/tour.js
+PASS JSON app/src/main/assets/tour/records.json
+PASS YAML syntax .github/workflows/android.yml
+PASS YAML syntax .github/workflows/firestore.yml
+PASS JavaScript syntax backend/tests/rules.test.mjs

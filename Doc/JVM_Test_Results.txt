@@ -1,0 +1,76 @@
+PASS: valid login
+PASS: valid registration
+PASS: invalid email
+PASS: blank email
+PASS: short password
+PASS: mismatch
+PASS: trimmed email
+PASS: empty search
+PASS: case-insensitive search
+PASS: trimmed query
+PASS: category search
+PASS: category matches
+PASS: category excludes other records
+PASS: no results
+PASS: add bookmark
+PASS: remove bookmark
+PASS: original set unchanged
+PASS: blank email spaces
+PASS: image path empty allowed
+PASS: valid bundled image
+PASS: valid panorama image
+PASS: image path traversal blocked
+PASS: external image path blocked
+PASS: wrong extension blocked
+PASS: valid artifact
+PASS: blank name
+PASS: long name
+PASS: empty category
+PASS: long period
+PASS: empty history
+PASS: oversized history
+PASS: unlicensed artifact
+PASS: insecure source
+PASS: malformed source
+PASS: source credentials rejected
+PASS: malicious image
+PASS: sample small image
+PASS: sample exact bound
+PASS: sample large image
+PASS: sample odd dimensions
+PASS: coordinate valid
+PASS: coordinate zero
+PASS: coordinate boundaries
+PASS: coordinate out of range
+PASS: longitude out of range
+PASS: coordinate NaN
+PASS: coordinate Infinity
+PASS: coordinate blank
+PASS: quiz correct
+PASS: quiz wrong
+PASS: quiz no selection
+PASS: quiz invalid index
+PASS: progress empty
+PASS: progress half
+PASS: progress full
+PASS: progress capped
+PASS: progress negative capped
+PASS: progress overflow safe
+PASS: local session initially absent
+PASS: invalid registration rejected
+PASS: mismatched confirmation rejected
+PASS: first local account created as demo admin
+PASS: normalized email
+PASS: local session persisted
+PASS: password not stored as plaintext
+PASS: duplicate email rejected
+PASS: logout persists
+PASS: incorrect password rejected
+PASS: wrong password creates no session
+PASS: correct password restores account
+PASS: second account is not admin
+PASS: account identities isolated
+PASS: same passwords use distinct salted hashes
+PASS: nonexistent account rejected
+PASS: oversized password rejected
+75 checks passed. JVM-only; no Firebase or Android runtime exercised.
