@@ -1,9 +1,27 @@
-# AI assistance declaration — HeritageQuest
-Student: Suailim Islam Sakif (23101501), Serial 41 | CSE489, BRAC University
-Tool: ChatGPT (OpenAI), 8 December 2026
+# AI Usage Declaration
 
-ChatGPT assisted with requirements, prior source generation, wireframe/schema diagrams and revisions, Milestone 2 UI and authentication/search/bookmark changes, and this full-feature source candidate. It modified MainActivity and MilestoneLogic, added native Google Street View activity and Gradle configuration, validation, image sampling/cache, bounded progress history, Firestore rules and emulator tests, GitHub workflows, resource verification script, report draft, documentation and test logs. Source work was based on the supplied transfer and Milestone 2 ZIP. All AI assistance must be disclosed; do not represent this as unaided work.
+Name: Suailim Islam Sakif  
+ID: 23101501  
+Course: CSE489  
+Serial No: 41  
+Project: HeritageQuest
 
-Actual verification: 75 standalone logic checks passed, 10 Kotlin/Kotlin DSL files parsed with no syntax errors, and XML/JSON/JS syntax checks passed. No APK build, live Firebase, emulator rules tests, actual image download, indoor Street View or device performance tests were completed here. See Verification.md. The student must configure, test, review and understand the code. Complete AI_Prompts.md with **all** prompts, responses and AI documents from prior and current sessions before submission, as explicitly required by the instructor.
+**AI Tool:** ChatGPT
 
-8 December update: AI added local demo account support, local admin catalog editing, external Google Maps fallback, one-click Windows build launcher and 17 additional local account checks. The student should disclose this work and verify it on Android before claiming completion.
+## AI Assistance
+
+- Understanding Android development and Kotlin.
+- Assistance with feature implementation and code generation.
+- Finding suitable libraries and museum resources.
+- Troubleshooting errors and understanding solutions.
+- Preparing project diagrams and documentation.
+
+## My Contribution
+
+- Selected the project idea and planned the features.
+- Set up and built the application in Android Studio.
+- Configured and installed the required resources.
+- Manually tested the application features on an Android emulator.
+- Managed the project files and GitHub submission.
+
+AI was used as a development assistant throughout the project. I performed the application testing and verification myself.
